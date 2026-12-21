@@ -10,7 +10,7 @@ on:
         required: true
         default: 0.0.1
       ref:
-        description: Branch or commit of slimhq/slim-app to build
+        description: Branch or commit of nilbuild/slim-app to build
         required: true
         default: main
 
@@ -49,7 +49,7 @@ jobs:
             PUBLISH=true
             REF=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$GITHUB_REF_NAME")
             if [ "$(echo "$REF" | jq -r .object.type)" != "tag" ]; then
-              echo "$GITHUB_REF_NAME has to be an annotated tag: cut releases with make patch|minor|major in slimhq/slim-app." >&2
+              echo "$GITHUB_REF_NAME has to be an annotated tag: cut releases with make patch|minor|major in nilbuild/slim-app." >&2
               exit 1
             fi
             TAG=$(gh api "repos/$GITHUB_REPOSITORY/git/tags/$(echo "$REF" | jq -r .object.sha)")
@@ -57,7 +57,7 @@ jobs:
             COMMIT=$(echo "$TAG" | jq -r .object.sha)
             SOURCE=$(gh api "repos/$GITHUB_REPOSITORY/git/commits/$COMMIT" -q .message | sed -n 's/^source: \([0-9a-f]\{40\}\)$/\1/p')
             if [ -z "$SOURCE" ]; then
-              echo "The tag's commit doesn't name a slimhq/slim-app commit (source: <sha>)." >&2
+              echo "The tag's commit doesn't name a nilbuild/slim-app commit (source: <sha>)." >&2
               exit 1
             fi
           fi
@@ -65,7 +65,7 @@ jobs:
             echo "Not a version: $VERSION" >&2
             exit 1
           fi
-          echo "Building Slim $VERSION from slimhq/slim-app@$SOURCE (publish: $PUBLISH)"
+          echo "Building Slim $VERSION from nilbuild/slim-app@$SOURCE (publish: $PUBLISH)"
           {
             echo "version=$VERSION"
             echo "source=$SOURCE"
@@ -100,7 +100,7 @@ jobs:
           chmod 600 "$KEY"
           export GIT_SSH_COMMAND="ssh -i $KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o LogLevel=ERROR"
           git init -q .
-          git remote add origin git@github.com:slimhq/slim-app.git
+          git remote add origin git@github.com:nilbuild/slim-app.git
           git fetch -q --depth 1 origin "$SOURCE"
           git -c advice.detachedHead=false checkout -q FETCH_HEAD
           git remote remove origin
@@ -168,7 +168,7 @@ jobs:
           chmod 600 "$KEY"
           export GIT_SSH_COMMAND="ssh -i $KEY -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o LogLevel=ERROR"
           git init -q .
-          git remote add origin git@github.com:slimhq/slim-app.git
+          git remote add origin git@github.com:nilbuild/slim-app.git
           git fetch -q --depth 1 origin "$SOURCE"
           git -c advice.detachedHead=false checkout -q FETCH_HEAD
           git remote remove origin
