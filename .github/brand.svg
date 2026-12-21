@@ -5,5 +5,5 @@
 <clipPath id="c"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
 </defs>
 <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#g)" filter="url(#s)"/>
-<g clip-path="url(#c)"><g transform="translate(100 100) scale(8.24)"><circle cx="50" cy="36" r="15" fill="#ffffff"/><circle cx="32.5" cy="46" r="12.5" fill="#ffffff"/><circle cx="67.5" cy="46" r="12.5" fill="#ffffff"/><circle cx="34" cy="62.5" r="12.5" fill="#ffffff"/><circle cx="66" cy="62.5" r="12.5" fill="#ffffff"/><circle cx="50" cy="68" r="12.5" fill="#ffffff"/><circle cx="50" cy="52" r="15" fill="#ffffff"/><circle cx="44" cy="52" r="3.8" fill="#121915"/><circle cx="56" cy="52" r="3.8" fill="#121915"/></g></g>
+<g clip-path="url(#c)"><g transform="translate(100 100) scale(8.24)"><path d="M47 23C64 21 79 33 78 51C77 69 65 79 48 78C31 77 21 66 22 50C23 35 32 24 47 23Z" fill="#ffffff"/><ellipse cx="42.5" cy="50.5" rx="3.3" ry="4.4" fill="#121915"/><ellipse cx="57.5" cy="50.5" rx="3.3" ry="4.4" fill="#121915"/></g></g>
 </svg>
