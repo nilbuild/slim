@@ -6,7 +6,7 @@
 
   <p align="center">
     <a href="https://slim.sh"><img src="https://img.shields.io/badge/Visit-slim.sh-black.svg"/></a>
-    <a href="https://github.com/slimhq/slim/releases/latest"><img src="https://img.shields.io/github/v/release/slimhq/slim?label=release&color=black"/></a>
+    <a href="https://github.com/nilbuild/slim/releases/latest"><img src="https://img.shields.io/github/v/release/nilbuild/slim?label=release&color=black"/></a>
   </p>
 </p>
 
@@ -21,7 +21,7 @@
 
 ### Download
 
-Get the app from [slim.sh](https://slim.sh/#download) or the [latest release](https://github.com/slimhq/slim/releases/latest): a universal `.dmg` for Apple Silicon and Intel Macs, or a `.deb` or `.rpm` for Linux (x86_64 and arm64). The app includes the `slim` command. Just the command line tool, on macOS or Linux:
+Get the app from [slim.sh](https://slim.sh/#download) or the [latest release](https://github.com/nilbuild/slim/releases/latest): a universal `.dmg` for Apple Silicon and Intel Macs, or a `.deb` or `.rpm` for Linux (x86_64 and arm64). The app includes the `slim` command. Just the command line tool, on macOS or Linux:
 
 ```sh
 curl -fsSL https://slim.sh/install.sh | sh
@@ -29,12 +29,12 @@ curl -fsSL https://slim.sh/install.sh | sh
 
 ### Changelog
 
-Every release and what changed is on the [releases page](https://github.com/slimhq/slim/releases). The app shows the same notes under **What's new**.
+Every release and what changed is on the [releases page](https://github.com/nilbuild/slim/releases). The app shows the same notes under **What's new**.
 
 ### Feedback and issues
 
-Found a bug or have an idea? [Open an issue](https://github.com/slimhq/slim/issues/new/choose).
+Found a bug or have an idea? [Open an issue](https://github.com/nilbuild/slim/issues/new/choose).
 
 ---
 
-This repository holds Slim's releases and issue tracker; the source lives elsewhere. The original Go CLI is on the [`go-cli`](https://github.com/slimhq/slim/tree/go-cli) branch.
+This repository holds Slim's releases and issue tracker; the source lives elsewhere. The original Go CLI is on the [`go-cli`](https://github.com/nilbuild/slim/tree/go-cli) branch.
